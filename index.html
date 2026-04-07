@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mijn Handleiding</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0e0f14;
+      --card:#161821;
+      --border:rgba(255,255,255,0.06);
+      --text:#e8eaf0;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family:'Inter', sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.7;
+    }
+
+    header{
+      padding:60px 20px 35px;
+      text-align:center;
+      border-bottom:1px solid var(--border);
+    }
+
+    h1{
+      font-size:2.6rem;
+      font-weight:600;
+      margin:0 0 10px;
+    }
+
+    header p{
+      color:var(--text);
+      font-size:0.95rem;
+      opacity:0.7;
+    }
+
+    .container{
+      max-width:900px;
+      margin:auto;
+      padding:25px 18px;
+    }
+
+    .section{
+      margin-bottom:25px;
+      opacity:0;
+      transform:translateY(20px);
+      transition:0.8s ease;
+    }
+
+    .section.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:24px;
+    }
+
+    h2{
+      font-size:1.3rem;
+      margin-bottom:14px;
+      font-weight:600;
+    }
+
+    p{
+      color:var(--text);
+      margin-bottom:14px;
+      font-size:0.95rem;
+      opacity:0.9;
+    }
+
+    footer{
+      text-align:center;
+      padding:35px 15px;
+      border-top:1px solid var(--border);
+      color:var(--text);
+      opacity:0.6;
+      font-size:0.85rem;
+    }
+
+    @media (max-width:600px){
+      h1{font-size:2rem}
+      .card{padding:20px}
+      p{font-size:0.92rem}
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Mijn Handleiding</h1>
+  <p>Als je dit leest, leer je me echt kennen zoals ik ben</p>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <div class="card">
+      <h2>🧠 Wie ik ben</h2>
+      <p>
+        Ik ben niet iemand die op de oppervlakte leeft. Alles wat ik zie, hoor of voel, gaat automatisch een laag dieper bij mij.
+        Waar anderen dingen snel loslaten of niet eens opmerken, blijf ik er vaak nog over nadenken.
+      </p>
+      <p>
+        Ik analyseer veel, maar ik voel nog meer. Het is niet alleen denken of alleen voelen — het is een constante combinatie van allebei.
+        Dat maakt dat ik situaties en mensen vaak sneller doorzie, maar ook dat ik soms blijf hangen in gedachten die anderen allang vergeten zijn.
+      </p>
+      <p>
+        Echtheid is voor mij het belangrijkste wat er is. Ik merk meteen wanneer iets niet klopt.
+        Nep gedrag, geforceerde energie of mensen die niet zichzelf zijn, daar haak ik automatisch op af.
+      </p>
+      <p>
+        Daarom ben ik selectief. Niet omdat ik afstandelijk ben of mensen niet nodig heb, maar omdat ik alleen ruimte maak voor dingen die echt voelen.
+        Ik laat niet iedereen dichtbij komen, maar als je er eenmaal bent, betekent dat wel dat je echt belangrijk voor me bent.
+      </p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="card">
+      <h2>❤️ Relaties</h2>
+      <p>
+        In relaties ben ik geen middenweg. Het is bij mij alles of niets.
+        Als ik iemand kies, dan ga ik er volledig voor. Niet half, niet voorzichtig — maar echt.
+      </p>
+      <p>
+        Ik val niet alleen op uiterlijk of simpele dingen. Ik val op energie, op hoe iemand me laat voelen,
+        op die klik die je niet echt kunt uitleggen maar gewoon voelt.
+      </p>
+      <p>
+        Tegelijk heb ik rust nodig. Stabiliteit. Iemand die niet ineens verandert of onduidelijk wordt.
+        Want op het moment dat dingen vaag worden, ga ik nadenken.
+        En als ik ga nadenken, kan ik mezelf verliezen in die gedachten.
+      </p>
+      <p>
+        Ik kan intens liefhebben, maar daardoor ben ik ook gevoeliger voor dingen die niet kloppen.
+        Gemixte signalen, afstand zonder uitleg of gedrag dat niet consistent is,
+        dat zorgt ervoor dat ik twijfel en overdenk.
+      </p>
+      <p>
+        Soms voelt chaos interessant of aantrekkelijk, maar diep van binnen weet ik dat ik het beste functioneer met iemand die rustig is,
+        duidelijk is en gewoon blijft.
+      </p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="card">
+      <h2>🤝 Vriendschappen</h2>
+      <p>
+        Ik ben geen persoon van grote groepen of oppervlakkige contacten.
+        Ik kies bewust voor een kleine circle met mensen die echt zijn.
+      </p>
+      <p>
+        Voor mij gaat vriendschap niet om hoeveel mensen je kent,
+        maar om hoe echt de connectie is.
+        Ik heb liever een paar mensen die me echt begrijpen,
+        dan veel mensen die alleen de oppervlakte zien.
+      </p>
+      <p>
+        Als je dichtbij me staat, ben ik loyaal.
+        Ik luister, ik onthoud dingen en ik ben er wanneer het nodig is.
+      </p>
+      <p>
+        Maar die energie moet wel wederzijds zijn.
+        Als ik merk dat ik meer geef dan ik terugkrijg,
+        trek ik me langzaam terug.
+        Niet uit boosheid, maar omdat ik mezelf bescherm.
+      </p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="card">
+      <h2>⚠️ Valkuilen</h2>
+      <p>
+        Omdat ik dingen zo intens voel en analyseer,
+        kan ik ook blijven hangen in situaties of mensen.
+      </p>
+      <p>
+        Ik zie vaak potentie in mensen.
+        Wie ze zouden kunnen zijn,
+        in plaats van alleen wie ze op dat moment zijn.
+      </p>
+      <p>
+        Daardoor kan ik soms te lang blijven,
+        of te veel geven,
+        terwijl ik diep van binnen al weet dat iets niet helemaal klopt.
+      </p>
+      <p>
+        Intensiteit kan voor mij voelen als liefde.
+        Maar niet alles wat sterk voelt,
+        is ook goed voor me.
+      </p>
+      <p>
+        Dat is iets waar ik mezelf soms aan moet herinneren:
+        rust, stabiliteit en duidelijkheid zijn uiteindelijk waardevoller
+        dan chaos die alleen maar heftig voelt.
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Als je dit begrijpt, begrijp je mij.
+</footer>
+
+<script>
+  const sections = document.querySelectorAll('.section');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  sections.forEach(sec => observer.observe(sec));
+</script>
+
+</body>
+</html>
